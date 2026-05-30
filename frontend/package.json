@@ -1,0 +1,17 @@
+{
+  "name": "dispatch-dashboard",
+  "version": "1.0.0",
+  "description": "外卖物流平台智能派单大屏",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.158.0",
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
